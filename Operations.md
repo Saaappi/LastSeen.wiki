@@ -1,4 +1,4 @@
-### Versioning Explained
+### Versioning
 **Format**: A.B.C.D.XXXX
 
 * **A**: This number represents the **VERSION** of the addon. This number will seldom change.

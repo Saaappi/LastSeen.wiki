@@ -1,3 +1,2 @@
-
-* [Vandiel](https://github.com/vandiel01) - Vandiel is the one responsible for reporting a good chunk of bugs and quirks for LastSeen. The addon wouldn't be _as_ polished without his contributions. Thank you so much for your support!
 * [Crieve](https://github.com/DFortun81) - Crieve is a huge inspiration to me for addon development and collecting in World of Warcraft. My contributions to [All The Things](https://github.com/DFortun81/AllTheThings) and conversations with the author himself have led me to build LastSeen, as well as other addons. Thank you for the inspiration and the wonderful addon, Crieve!
+* [Vandiel](https://github.com/vandiel01) - Vandiel is the one responsible for reporting a good chunk of bugs and quirks for LastSeen. The addon wouldn't be _as_ polished without his contributions. Thank you so much for your support!

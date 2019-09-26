@@ -7,7 +7,7 @@
 * **D**: This number represents the **OPERATIONAL** changes of the addon. Operational changes are those that don't directly impact user experience (UX).
 * **XXXX**: This number represents the **BUILD** of the addon. The first two digits represent the month of the release. The last two digits represent the day of the release.
 
-### Data
+### How Data is Stored
 ```
 [6550] = {
 	["itemName"] = "Soldier's Wristguards",

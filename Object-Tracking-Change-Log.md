@@ -1,3 +1,4 @@
 # Patch 1.0.4.0
 * Gift of Anzu, Spires of Arak
 * Fishing Pools, Ore, Herbs, Skinning
+* Clumsy Cragmaul Brute, Frostfire Ridge

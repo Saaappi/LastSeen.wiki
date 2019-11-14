@@ -2,3 +2,4 @@
 * Gift of Anzu, Spires of Arak
 * Fishing Pools, Ore, Herbs, Skinning
 * Clumsy Cragmaul Brute, Frostfire Ridge
+* Bladespire Primalist, Frostfire Ridge

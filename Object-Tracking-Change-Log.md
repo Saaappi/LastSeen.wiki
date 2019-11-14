@@ -4,3 +4,4 @@
 * Clumsy Cragmaul Brute, Frostfire Ridge
 * Bladespire Primalist, Frostfire Ridge
 * Scout's Belongings, Tanaan Jungle
+* Mine Cart, Garrison

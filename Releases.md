@@ -1,9 +1,11 @@
 **NOTE**: Playing on a release in the EOL (End of Life) state forfeits your right to support.
 
-| Release          | Code Name     | Notes         | Release Date  | EOL           |
-| -------------    | ------------- | ------------- | ------------- | ------------- |
-| 1.0.3.0.1023     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.3.0.1023)       | Oct 23, 2019 | Oct 2019  |
-| 1.0.2.0.1021     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.2.0.1021)       | Oct 21, 2019 | Oct 2019  |
-| 1.0.1.0.1002     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.1.0.1002)       | Oct 02, 2019 | Oct 2019  |
-| 11.6.1           | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/11.6.1)  | Sept 24, 2019           | Oct 2019  |
-| 11.6.0           | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/11.6.0)  | Sept 20, 2019           | Oct 2019  |
+| Release          | Code Name     | Notes         | Release Date  |
+| -------------    | ------------- | ------------- | ------------- |
+| 1.0.4.1.1123     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.4.1.1123)       | Nov 23, 2019 |
+| 1.0.4.0.1122     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.4.0.1122)       | Nov 22, 2019 |
+| 1.0.3.0.1023     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.3.0.1023)       | Oct 23, 2019 |
+| 1.0.2.0.1021     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.2.0.1021)       | Oct 21, 2019 |
+| 1.0.1.0.1002     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.1.0.1002)       | Oct 02, 2019 |
+| 11.6.1           | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/11.6.1)  | Sept 24, 2019           |
+| 11.6.0           | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/11.6.0)  | Sept 20, 2019           |

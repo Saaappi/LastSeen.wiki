@@ -1,5 +1,3 @@
-**NOTE**: Playing on a release in the EOL (End of Life) state forfeits your right to support.
-
 | Release          | Code Name     | Notes         | Release Date  |
 | -------------    | ------------- | ------------- | ------------- |
 | 1.0.4.3.1124     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.4.3.1124)       | Nov 24, 2019 |

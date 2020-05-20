@@ -12,7 +12,7 @@ Description
 > Removes items from the items database.
 
 Options
-> itemID ⁠- INTEGER
+> itemID ⁠- INTEGER  
 itemLink - STRING
 
 ***

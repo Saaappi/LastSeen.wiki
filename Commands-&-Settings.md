@@ -13,7 +13,7 @@ Description
 
 Options
 > itemID ⁠- INTEGER
-> itemLink - STRING
+itemLink - STRING
 
 ***
 

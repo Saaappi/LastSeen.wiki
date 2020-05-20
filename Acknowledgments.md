@@ -1,3 +1,3 @@
-* [Arcanemagus](https://github.com/Arcanemagus) - Arcanemagus has taken time from their life to contribute to LastSeen in one of the best forms: code. Thank you for your work, Arcane.
+* [Arcanemagus](https://github.com/Arcanemagus) - Arcanemagus has taken time from their life to contribute to LastSeen in one of the best forms: code.
 * [Crieve](https://github.com/DFortun81) - Crieve is a huge inspiration to me for development and collecting in _World of Warcraft_. [All The Things](https://github.com/DFortun81/AllTheThings) and conversations with Crieve led me to build LastSeen.
 * [Vandiel](https://github.com/vandiel01) - Vandiel is a devout bug finder, and is responsible for reporting most of the addon's bugs. The addon wouldn't be _as_ polished without their aid.

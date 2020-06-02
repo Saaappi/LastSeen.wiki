@@ -1,5 +1,6 @@
 | Version          | Code Name     | Notes         | Release Date  |
 | -------------    | ------------- | ------------- | ------------- |
+| 2.0              | ![](https://i.imgur.com/AV4Au15.png) Proudmoore    | [Release Notes]()       | ?? |
 | 1.0.4.4.1212     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.4.4.1212)       | Dec 12, 2019 |
 | 1.0.4.3.1124     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.4.3.1124)       | Nov 24, 2019 |
 | 1.0.4.2.1123     | ![](https://i.imgur.com/V3Svktt.png) Windrunner    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/1.0.4.2.1123)       | Nov 23, 2019 |

@@ -1,8 +1,8 @@
 | Version          | Code Name     | Notes         | Release Date  |
 | -------------    | ------------- | ------------- | ------------- |
-| 3.0.6            | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes]()                | October 16, 2020 |
-| 3.0.5            | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes]()                | October 15, 2020 |
-| 3.0              | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes]()                | October 13, 2020 |
+| 3.0.6            | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/3.0.6)                | October 16, 2020 |
+| 3.0.5            | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/3.0.5)                | October 15, 2020 |
+| 3.0              | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/3.0)                | October 13, 2020 |
 | 2.3              | ![](https://i.imgur.com/YOuU7Wa.png) Proudmoore    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/2.3)                | July 1, 2020 |
 | 2.2              | ![](https://i.imgur.com/YOuU7Wa.png) Proudmoore    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/2.2)                | June 17, 2020 |
 | 2.1              | ![](https://i.imgur.com/YOuU7Wa.png) Proudmoore    | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/2.1)                | June 14, 2020 |

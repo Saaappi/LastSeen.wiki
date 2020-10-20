@@ -1,5 +1,5 @@
 | Version          | Code Name     | Notes         | Release Date  | Supported Patch  |
-| -------------    | ------------- | ------------- | ------------- |
+| -------------    | ------------- | ------------- | ------------- | ------------- |
 | 3.0.7            | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/3.0.7)                | October 20, 2020 | 9.0.1 |
 | 3.0.6            | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/3.0.6)                | October 16, 2020 | 9.0.1 |
 | 3.0.5            | ![](https://imgur.com/HgoBJX0.png) Denathrius      | [Release Notes](https://github.com/DrOxlotus/LastSeen/releases/tag/3.0.5)                | October 15, 2020 | 9.0.1 |

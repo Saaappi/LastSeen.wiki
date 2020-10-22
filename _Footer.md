@@ -1,1 +1,1 @@
-© 2020 Oxlotus/Lightsky/Smallbuttons
+© 2020 iamlightsky
